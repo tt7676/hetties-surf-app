@@ -1,0 +1,23 @@
+# Streamlit secrets (keep local, don't push to GitHub)
+.streamlit/secrets.toml
+
+# Claude settings (may contain API keys)
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.env
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
